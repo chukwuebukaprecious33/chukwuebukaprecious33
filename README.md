@@ -16,5 +16,4 @@ Three Android apps share one Node.js order service. When a simulated gas reading
 
 ## Other work
 
-- [Football fixture analysis](https://github.com/chukwuebukaprecious33/jackpot-web-app) explores possible match outcomes with Python and Flask.
 - [AI and automation](https://github.com/chukwuebukaprecious33/ai-automation-journey) is my notebook for what I'm learning and building.
